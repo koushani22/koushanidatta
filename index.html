@@ -6,11 +6,67 @@
 <style>[data-screen-label="Portfolio title"]{z-index:2}</style>
 <script src="./support.js"></script>
 <style id="portfolio-v2-night">
-html,body{background:#000000!important;color:#F6F2EC}
-[data-screen-label="Portfolio title"] h1,[data-screen-label="Portfolio title"] h1 span{color:#F6F2EC!important}
-#top,#top .kos-mobile-menu{background:#000000!important;color:#F6F2EC!important;border-color:rgba(246,242,236,.18)!important}
-#top a:hover{color:#C41E2A!important}
-[data-screen-label="More work"]{color:#F6F2EC!important}
+:root{color-scheme:dark;--night:#09090B;--surface:#121317;--surface-raised:#191A1F;--paper:#F4F1EA;--muted:#B9B5B0;--line:rgba(244,241,234,.16);--red:#D82A3A;--mint:#BFE9D1}
+html,body{background:var(--night)!important;color:var(--paper)!important}
+body{font-family:'Anybody',sans-serif}
+::selection{background:var(--red);color:var(--paper)}
+a{color:inherit}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--mint)!important;outline-offset:4px}
+#top,#top .kos-mobile-menu{background:rgba(9,9,11,.94)!important;color:var(--paper)!important;border-color:var(--line)!important;backdrop-filter:blur(16px)}
+#top{box-shadow:0 1px 0 var(--line)}
+#top a{transition:color .2s ease,opacity .2s ease}
+#top a:hover,#top a:focus-visible{color:var(--red)!important}
+#top .kos-mobile-menu a{color:var(--paper)!important}
+#top .kos-mobile-menu a:hover{color:var(--mint)!important}
+[data-screen-label="Portfolio title"]{min-height:min(76vh,780px)!important;align-items:flex-start!important;justify-content:center!important;gap:clamp(24px,5vh,52px)!important;padding:clamp(90px,15vh,160px) clamp(22px,8vw,140px) clamp(42px,8vh,90px)!important;background:radial-gradient(ellipse at 80% 30%,rgba(216,42,58,.15),transparent 38%),radial-gradient(ellipse at 10% 90%,rgba(191,233,209,.08),transparent 38%),var(--night)!important}
+[data-screen-label="Portfolio title"] h1{align-self:flex-start!important;font-size:clamp(68px,13.5vw,224px)!important;letter-spacing:-.065em!important;line-height:.82!important;color:var(--paper)!important}
+[data-screen-label="Portfolio title"] h1 span[data-l="8"]{color:var(--red)!important}
+.v2-hero-note{position:relative;z-index:1;align-self:flex-end;width:min(100%,440px);margin-right:clamp(0px,5vw,84px);display:flex;flex-direction:column;align-items:flex-start;gap:16px}
+.v2-hero-note .v2-kicker{font:500 11px/1.5 'IBM Plex Mono',monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--mint)}
+.v2-hero-note p{max-width:22ch;margin:0;color:var(--paper);font:400 clamp(24px,3vw,42px)/1.05 'Instrument Serif',serif;letter-spacing:-.025em}
+.v2-hero-note a{display:inline-flex;align-items:center;gap:10px;padding:10px 14px;border:1px solid var(--line);border-radius:999px;color:var(--paper)!important;font:500 11px/1 'IBM Plex Mono',monospace;letter-spacing:.1em;text-transform:uppercase;transition:background .2s ease,border-color .2s ease,transform .2s ease}
+.v2-hero-note a::after{content:"↘";color:var(--red);font-size:15px}
+.v2-hero-note a:hover{background:var(--surface-raised);border-color:rgba(191,233,209,.55);transform:translateY(-2px)}
+[data-screen-label="What I do"]{color:var(--paper)!important;border-color:var(--line)!important;background:var(--night)!important}
+[data-screen-label="What I do"] *{color:inherit}
+#work,#experimental,#about,#recognition,#experience,#contact,[data-screen-label="More work"]{color:var(--paper)!important;background-color:var(--night)!important}
+#work h2,#experimental h2,#about h2,#recognition h2,#experience h2{color:var(--paper)!important}
+#work>div:last-child>a,#experimental>div:last-child>a,#recognition a{overflow:hidden;border:1px solid var(--line)!important;border-radius:16px!important;background:var(--surface)!important;box-shadow:0 18px 48px rgba(0,0,0,.3)!important;transition:transform .45s cubic-bezier(.2,.75,.25,1),border-color .25s ease,box-shadow .25s ease!important}
+#work>div:last-child>a:hover,#experimental>div:last-child>a:hover,#recognition a:hover{transform:translateY(-5px);border-color:rgba(191,233,209,.4)!important;box-shadow:0 26px 60px rgba(0,0,0,.42)!important}
+#work a>div:last-child,#experimental a>div:last-child{background:var(--surface)!important;border-top:1px solid var(--line)!important;color:var(--paper)!important}
+#work a>div:last-child span,#experimental a>div:last-child span{color:var(--paper)!important}
+#work a>div:first-child,#experimental a>div:first-child{background:var(--surface)!important;border-color:var(--line)!important}
+#work img,#experimental img{transition:transform .8s cubic-bezier(.2,.75,.25,1),filter .4s ease}
+#work a:hover img,#experimental a:hover img{transform:scale(1.025);filter:saturate(1.04)}
+#recognition a{background:var(--surface)!important;color:var(--paper)!important}
+#recognition a span{color:var(--paper)!important}
+#about{padding-top:clamp(48px,7vh,84px)}
+#about [style*="background:#000000"],#about [style*="background:#000"]{background:var(--surface)!important}
+#experience>div:first-child{background-color:var(--night)!important}
+#experience details{background:var(--surface)!important;border:1px solid var(--line)!important;box-shadow:0 12px 32px rgba(0,0,0,.26)!important;color:var(--paper)!important}
+#experience details summary,#experience details summary span,#experience details>div,#experience details p,#experience details li{color:var(--paper)!important}
+#experience details[open]{border-color:rgba(191,233,209,.38)!important}
+#experience details [data-plus]{color:var(--mint)!important}
+#contact{background:radial-gradient(ellipse at 80% 100%,rgba(216,42,58,.16),transparent 44%),var(--night)!important}
+#contact>div[aria-hidden="true"]{opacity:.32!important}
+#contact>div:last-child>span{background:var(--surface)!important;color:var(--mint)!important;border:1px solid var(--line)}
+#contact a{color:var(--paper)!important}
+#contact a:hover{color:var(--mint)!important}
+[data-screen-label="More work"]{border-color:var(--line)!important}
+[data-screen-label="More work"] button{color:var(--paper)!important}
+[style*="color:#14110F"],[style*="color:#14110f"],[style*="color:#4A3E8C"],[style*="color:#4A433E"]{color:var(--paper)!important}
+[style*="color:#2B2466"],[style*="color: #2B2466"]{color:var(--mint)!important}
+[style*="background:linear-gradient(180deg,#FFFFFF 0%,#F2EDF8 100%)"],[style*="background:linear-gradient(180deg, #FFFFFF 0%, #F2EDF8 100%)"],[style*="background:rgba(255,255,255,0.55)"],[style*="background:#F6F2EC"],[style*="background: #F6F2EC"]{background:var(--surface-raised)!important;color:var(--paper)!important;border-color:var(--line)!important}
+@media(max-width:760px){
+ [data-screen-label="Portfolio title"]{min-height:68svh!important;padding:clamp(110px,18vh,170px) 22px 44px!important;gap:22px!important}
+ [data-screen-label="Portfolio title"] h1{font-size:clamp(62px,15vw,112px)!important;white-space:normal!important}
+ .v2-hero-note{align-self:flex-start;margin:0;width:min(100%,360px)}
+ .v2-hero-note p{font-size:clamp(26px,8vw,36px)}
+ #work>div:last-child>a,#experimental>div:last-child>a,#recognition a{border-radius:12px!important}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
 </style>
 </head>
 <body>
@@ -107,6 +163,11 @@ html,body{background:#000000!important;color:#F6F2EC}
         <h1 ref="{{ titleRef }}" style="position:relative;z-index:1;margin:0;display:flex;justify-content:center;align-items:baseline;font-size:clamp(58px,15vw,280px);line-height:0.88;letter-spacing:-0.025em;white-space:nowrap;pointer-events:auto;user-select:none;">
           <span data-l="0" style="display:inline-block;">P</span><span data-l="1" style="display:inline-block;">o</span><span data-l="2" style="display:inline-block;">r</span><span data-l="3" style="display:inline-block;">t</span><span data-l="4" style="display:inline-block;">f</span><span data-l="5" style="display:inline-block;">o</span><span data-l="6" style="display:inline-block;">l</span><span data-l="7" style="display:inline-block;">i</span><span data-l="8" style="display:inline-block;">o</span>
         </h1>
+  <div class="v2-hero-note">
+    <span class="v2-kicker">Independent designer · London</span>
+    <p>Brand identities and packaging people want to pick up.</p>
+    <a href="#work">Explore selected work</a>
+  </div>
 </section>
 <section data-screen-label="What I do" aria-label="What I do" style="position:relative;z-index:2;overflow:hidden;padding:clamp(18px,3vh,30px) 0;border-top:1px solid rgba(43,36,102,0.14);border-bottom:1px solid rgba(43,36,102,0.14);-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);">
   <div style="display:flex;width:max-content;gap:22px;animation:kmq 90s linear infinite;" style-hover="animation-play-state:paused">
