@@ -15,17 +15,17 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
   <style>
     *{box-sizing:border-box}
-    html,body{margin:0;padding:0;background:#F3EEE8;color:#14110F}
+    html,body{margin:0;padding:0;background:#000;color:#F3EEE8}
     a{color:inherit;text-decoration:none}
     a:hover{color:#C41E2A}
     ::selection{background:#C41E2A;color:#fff}
-    .becoming-shell{background:#F3EEE8;color:#14110F;font-family:'DM Sans',sans-serif}
+    .becoming-shell{background:#000;color:#F3EEE8;font-family:'DM Sans',sans-serif}
     .becoming-nav{position:sticky;top:0;z-index:50;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;padding:14px clamp(16px,3vw,40px);background:rgba(246,242,236,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(43,36,102,.12);font-family:'IBM Plex Mono',monospace;font-weight:600;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase}
     .becoming-nav a:last-child{justify-self:end;border-bottom:1.5px solid currentColor;padding-bottom:2px}
     .becoming-nav .project-index{color:#C41E2A;text-align:center}
-    .becoming-content{display:flex;flex-direction:column;gap:clamp(16px,2.4vw,32px);padding:clamp(20px,4vw,56px) clamp(12px,3vw,40px)}
+    .becoming-content{display:flex;flex-direction:column;gap:0;padding:0;background:#000}.becoming-content .becoming-slide{border-radius:0!important;box-shadow:none!important}.becoming-content .becoming-slide img{display:block;width:100%;height:auto;object-fit:contain}
     .becoming-slide img{max-width:100%}
-    .becoming-case{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(24px,5vw,80px);align-items:center;padding:clamp(28px,5vw,76px);min-height:360px;border-radius:clamp(10px,1.4vw,22px);background:#080808;color:#F3EEE8;box-shadow:0 30px 60px -34px rgba(43,36,102,.35)}
+    .becoming-case{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(24px,5vw,80px);align-items:center;padding:clamp(28px,5vw,76px);min-height:360px;border-radius:0;background:#080808;color:#F3EEE8;box-shadow:none}
     .becoming-case .eyebrow{font:600 12px 'IBM Plex Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:#FF2429}
     .becoming-case h1{margin:20px 0 0;font-size:clamp(44px,7.5vw,112px);line-height:.88;letter-spacing:-.065em;font-weight:800}
     .becoming-case .case-copy{font-size:clamp(17px,2vw,25px);line-height:1.45;color:#E5E1DF;max-width:610px}
@@ -34,7 +34,7 @@
     .becoming-next{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:16px;padding:clamp(40px,7vw,96px) clamp(16px,3vw,32px);background:linear-gradient(180deg,#4A3E8C,#2B2466);color:#F6F2EC;font-family:'DM Sans',sans-serif;border-top:2px solid #C41E2A}
     .becoming-next .label{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
     .becoming-next .name{font:italic 400 clamp(40px,6vw,96px)/1 'Instrument Serif',serif;letter-spacing:-.02em}
-    @media(max-width:700px){.becoming-nav{font-size:9px;letter-spacing:.1em;gap:8px;padding:12px}.becoming-case{grid-template-columns:1fr;min-height:0}.becoming-case h1{font-size:clamp(48px,15vw,80px)}.becoming-content{padding:16px 10px;gap:16px}}
+    @media(max-width:700px){.becoming-nav{font-size:9px;letter-spacing:.1em;gap:8px;padding:12px}.becoming-case{grid-template-columns:1fr;min-height:0}.becoming-case h1{font-size:clamp(48px,15vw,80px)}.becoming-content{padding:0;gap:0}}
   </style>
   <script src="./lazy-video.js"></script>
   <script src="slide-nav.js"></script>
