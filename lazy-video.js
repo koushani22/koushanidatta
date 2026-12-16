@@ -11,7 +11,9 @@
   }, { rootMargin: '300px 0px' });
   function scan() {
     document.querySelectorAll('video[data-lazy]').forEach(function (v) {
-      if (v.__lz) return; v.__lz = 1; v.muted = true; v.playsInline = true; io.observe(v);
+      if (v.__lz) return; v.__lz = 1;
+      if (v.closest('.becoming-slide')) v.loop = true;
+      v.muted = true; v.playsInline = true; io.observe(v);
     });
   }
   scan();
